@@ -86,6 +86,9 @@ msgstr "Giải phóng phím tắt này"
 msgid "Fullscreen save shortcut"
 msgstr "Phím tắt lưu toàn màn hình"
 
+msgid "GNOME requires a focused SnapMark window to ask for one-time screenshot permission."
+msgstr "GNOME yêu cầu một cửa sổ SnapMark đang được chọn để hỏi quyền chụp màn hình một lần."
+
 msgid "GNOME's own screenshot tool currently uses this key. It will be moved to Shift+Print."
 msgstr "Công cụ chụp màn hình của GNOME hiện đang dùng phím này. Nó sẽ được chuyển sang Shift+Print."
 
@@ -94,6 +97,9 @@ msgstr "Công cụ chụp màn hình của GNOME đã dùng phím tắt này"
 
 msgid "General"
 msgstr "Chung"
+
+msgid "Grant permission"
+msgstr "Cấp quyền"
 
 msgid "Image format"
 msgstr "Định dạng ảnh"
@@ -187,6 +193,12 @@ msgstr "Lưu ảnh"
 
 msgid "Screenshot failed"
 msgstr "Chụp màn hình thất bại"
+
+msgid "Screenshot permission required"
+msgstr "Cần quyền chụp màn hình"
+
+msgid "Screenshot permission was denied."
+msgstr "Quyền chụp màn hình đã bị từ chối."
 
 msgid "Screenshot saved"
 msgstr "Đã lưu ảnh chụp"

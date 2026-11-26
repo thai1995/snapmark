@@ -58,11 +58,49 @@ def _is_temporary(path: str) -> bool:
     return any(c and real.startswith(os.path.realpath(c) + os.sep) for c in candidates)
 
 
+def export_window_handle(window, callback: Callable[[str, Callable[[], None]], None]) -> None:
+    """Export an XDG-portal parent_window handle (e.g. ``wayland:<id>``) for ``window``."""
+    surface = window.get_surface()
+    try:
+        gi.require_version("GdkWayland", "4.0")
+        from gi.repository import GdkWayland
+    except (ValueError, ImportError):
+        callback("", lambda: None)
+        return
+
+    if surface is None or not isinstance(surface, GdkWayland.WaylandToplevel):
+        callback("", lambda: None)
+        return
+
+    state = {"unexported": False}
+
+    def unexport() -> None:
+        if not state["unexported"]:
+            state["unexported"] = True
+            try:
+                GdkWayland.WaylandToplevel.unexport_handle(surface)
+            except Exception:
+                pass
+
+    def on_exported(_toplevel, handle: str, *_extra) -> None:
+        callback(f"wayland:{handle}" if handle else "", unexport)
+
+    try:
+        ok = GdkWayland.WaylandToplevel.export_handle(surface, on_exported)
+    except Exception:
+        ok = False
+    if not ok:
+        callback("", lambda: None)
+
+
 def capture_screen(
     connection: Optional[Gio.DBusConnection],
     on_success: Callable[[cairo.ImageSurface], None],
     on_cancel: Callable[[], None],
     on_error: Callable[[str], None],
+    *,
+    parent_window: str = "",
+    on_permission_denied: Optional[Callable[[], None]] = None,
 ) -> None:
     """Ask the portal for a non-interactive screenshot of the whole screen."""
     try:
@@ -94,6 +132,9 @@ def capture_screen(
         code, results = params.unpack()
         if code == 1:
             on_cancel()
+            return
+        if code == 2 and on_permission_denied is not None:
+            on_permission_denied()
             return
         if code != 0:
             on_error(f"Screenshot portal returned error code {code}")
@@ -140,7 +181,7 @@ def capture_screen(
         PORTAL_PATH,
         SCREENSHOT_IFACE,
         "Screenshot",
-        GLib.Variant("(sa{sv})", ("", options)),
+        GLib.Variant("(sa{sv})", (parent_window, options)),
         GLib.VariantType.new("(o)"),
         Gio.DBusCallFlags.NONE,
         -1,

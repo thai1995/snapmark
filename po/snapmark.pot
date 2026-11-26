@@ -20,7 +20,7 @@ msgstr ""
 msgid "Automatic"
 msgstr ""
 
-#: snapmark/preferences.py:52
+#: snapmark/app.py:166 snapmark/preferences.py:52
 msgid "Cancel"
 msgstr ""
 
@@ -60,7 +60,7 @@ msgstr ""
 msgid "Color"
 msgstr ""
 
-#: snapmark/app.py:183
+#: snapmark/app.py:267
 msgid "Copied to clipboard"
 msgstr ""
 
@@ -68,7 +68,7 @@ msgstr ""
 msgid "Copy"
 msgstr ""
 
-#: snapmark/app.py:181
+#: snapmark/app.py:265
 msgid "Copy failed"
 msgstr ""
 
@@ -112,7 +112,11 @@ msgstr ""
 msgid "Fullscreen save shortcut"
 msgstr ""
 
-#: snapmark/app.py:322
+#: snapmark/app.py:162
+msgid "GNOME requires a focused SnapMark window to ask for one-time screenshot permission."
+msgstr ""
+
+#: snapmark/app.py:406
 msgid "GNOME's own screenshot tool currently uses this key. It will be moved to Shift+Print."
 msgstr ""
 
@@ -122,6 +126,10 @@ msgstr ""
 
 #: snapmark/preferences.py:173
 msgid "General"
+msgstr ""
+
+#: snapmark/app.py:167
+msgid "Grant permission"
 msgstr ""
 
 #: snapmark/preferences.py:156
@@ -152,11 +160,11 @@ msgstr ""
 msgid "Marker"
 msgstr ""
 
-#: snapmark/app.py:329
+#: snapmark/app.py:413
 msgid "Not now"
 msgstr ""
 
-#: snapmark/app.py:265
+#: snapmark/app.py:349
 msgid "Open folder"
 msgstr ""
 
@@ -184,7 +192,7 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
-#: snapmark/app.py:252
+#: snapmark/app.py:336
 msgid "Print failed"
 msgstr ""
 
@@ -224,7 +232,7 @@ msgstr ""
 msgid "Save as… (Ctrl+S)"
 msgstr ""
 
-#: snapmark/app.py:192 snapmark/app.py:238
+#: snapmark/app.py:276 snapmark/app.py:322
 msgid "Save failed"
 msgstr ""
 
@@ -236,7 +244,7 @@ msgstr ""
 msgid "Save fullscreen"
 msgstr ""
 
-#: snapmark/app.py:214
+#: snapmark/app.py:298
 msgid "Save screenshot"
 msgstr ""
 
@@ -244,11 +252,19 @@ msgstr ""
 msgid "Saving"
 msgstr ""
 
-#: snapmark/app.py:151
+#: snapmark/app.py:235
 msgid "Screenshot failed"
 msgstr ""
 
-#: snapmark/app.py:196 snapmark/app.py:243
+#: snapmark/app.py:160
+msgid "Screenshot permission required"
+msgstr ""
+
+#: snapmark/app.py:211
+msgid "Screenshot permission was denied."
+msgstr ""
+
+#: snapmark/app.py:280 snapmark/app.py:327
 msgid "Screenshot saved"
 msgstr ""
 
@@ -260,7 +276,7 @@ msgstr ""
 msgid "Select all"
 msgstr ""
 
-#: snapmark/app.py:330
+#: snapmark/app.py:414
 msgid "Set up shortcut"
 msgstr ""
 
@@ -276,7 +292,7 @@ msgstr ""
 msgid "SnapMark Preferences"
 msgstr ""
 
-#: snapmark/app.py:320
+#: snapmark/app.py:404
 #, python-format
 msgid "SnapMark will use the %s key to take screenshots."
 msgstr ""
@@ -293,7 +309,7 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
-#: snapmark/app.py:183
+#: snapmark/app.py:267
 msgid "The screenshot is ready to paste."
 msgstr ""
 
@@ -305,6 +321,6 @@ msgstr ""
 msgid "Undo (Ctrl+Z)"
 msgstr ""
 
-#: snapmark/app.py:328
+#: snapmark/app.py:412
 msgid "Welcome to SnapMark"
 msgstr ""

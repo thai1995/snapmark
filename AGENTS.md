@@ -63,7 +63,8 @@ Follow these rules to avoid regressions discovered on Ubuntu 26.04 (GTK 4.22.4 /
    - Always call `popover.unparent()` when closing/destroying custom popovers.
 6. **JPEG saving:** GTK4 has no `Gdk.pixbuf_get_from_surface`. Composite onto a white `cairo.FORMAT_RGB24` surface, encode to an in-memory PNG buffer, load via `GdkPixbuf.PixbufLoader`, and save JPEG with `quality`.
 7. **Tray icon:** Never import `AyatanaAppIndicator` (GTK3-only). Keep the pure `Gio.DBus` implementation in `snapmark/tray.py`.
-8. **Testing source changes on desktop:** Because `SnapMarkApp` uses `self.hold()` as a single-instance D-Bus service, kill the running daemon before restarting from source:
+8. **Wayland screenshot portal permission:** Always keep `"interactive": False` in `capture_screen` (never use `interactive=True`, which launches GNOME's built-in screenshot UI). On GNOME 50, `xdg-desktop-portal` blocks background access-prompt dialogs with `response = 2` (`Only the focused app is allowed to show a system access dialog`) until granted once from a focused window: `SnapMarkApp._show_permission_window` presents a focused window and exports a `wayland:<handle>` via `GdkWayland.WaylandToplevel.export_handle` for the one-time grant.
+9. **Testing source changes on desktop:** Because `SnapMarkApp` uses `self.hold()` as a single-instance D-Bus service, kill the running daemon before restarting from source:
    ```bash
    pkill -9 -f snapmark
    python3 -m snapmark &
