@@ -1,0 +1,29 @@
+[Desktop Entry]
+Type=Application
+Name=SnapMark
+GenericName=Screenshot Tool
+GenericName[vi]=Công cụ chụp màn hình
+Comment=Capture, annotate, copy and save screenshots
+Comment[vi]=Chụp, chú thích, sao chép và lưu ảnh màn hình
+Exec=snapmark
+Icon=io.tt.snapmark
+Terminal=false
+StartupNotify=false
+Categories=Graphics;GTK;
+Keywords=screenshot;capture;screen;annotate;snapmark;
+Actions=capture;fullscreen-save;preferences;
+
+[Desktop Action capture]
+Name=Capture
+Name[vi]=Chụp màn hình
+Exec=snapmark --capture
+
+[Desktop Action fullscreen-save]
+Name=Save fullscreen
+Name[vi]=Lưu toàn màn hình
+Exec=snapmark --fullscreen-save
+
+[Desktop Action preferences]
+Name=Preferences
+Name[vi]=Tùy chọn
+Exec=snapmark --preferences

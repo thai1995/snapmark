@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.tt.snapmark</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>SnapMark</name>
+  <summary>Capture a region of the screen and annotate it on the spot</summary>
+  <url type="homepage">https://github.com/thai1995/snapmark</url>
+  <url type="bugtracker">https://github.com/thai1995/snapmark/issues</url>
+  <developer id="io.tt.snapmark">
+    <name>SnapMark contributors</name>
+  </developer>
+  <description>
+    <p>
+      SnapMark is a fast screenshot and annotation tool for GNOME on Wayland. Press a shortcut, drag to select
+      a region of the frozen screen, annotate it with a pen, lines, arrows, rectangles, a marker or text,
+      then copy it to the clipboard, save it or print it.
+    </p>
+    <p>Everything stays on your computer: there is no upload or sharing service.</p>
+  </description>
+  <launchable type="desktop-id">io.tt.snapmark.desktop</launchable>
+  <provides>
+    <binary>snapmark</binary>
+  </provides>
+  <categories>
+    <category>Graphics</category>
+  </categories>
+  <keywords>
+    <keyword>screenshot</keyword>
+    <keyword>capture</keyword>
+    <keyword>annotate</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-11-26">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

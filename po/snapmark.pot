@@ -1,0 +1,310 @@
+# SnapMark translation template.
+# This file is distributed under the same license as the SnapMark package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: snapmark 0.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: snapmark/preferences.py:106
+msgid "A second shortcut saves the whole screen without opening the editor"
+msgstr ""
+
+#: snapmark/toolbars.py:334
+msgid "Arrow"
+msgstr ""
+
+#: snapmark/preferences.py:181
+msgid "Automatic"
+msgstr ""
+
+#: snapmark/preferences.py:52
+msgid "Cancel"
+msgstr ""
+
+#: snapmark/tray.py:128
+msgid "Capture"
+msgstr ""
+
+#: snapmark/preferences.py:88
+msgid "Capture and shortcuts"
+msgstr ""
+
+#: snapmark/preferences.py:91
+msgid "Capture shortcut"
+msgstr ""
+
+#: snapmark/preferences.py:94 snapmark/preferences.py:115
+msgid "Change…"
+msgstr ""
+
+#: snapmark/preferences.py:265
+msgid "Choose save folder"
+msgstr ""
+
+#: snapmark/preferences.py:143
+msgid "Choose…"
+msgstr ""
+
+#: snapmark/overlay.py:697
+msgid "Close"
+msgstr ""
+
+#: snapmark/toolbars.py:566
+msgid "Close (Esc)"
+msgstr ""
+
+#: snapmark/toolbars.py:351
+msgid "Color"
+msgstr ""
+
+#: snapmark/app.py:183
+msgid "Copied to clipboard"
+msgstr ""
+
+#: snapmark/overlay.py:689
+msgid "Copy"
+msgstr ""
+
+#: snapmark/app.py:181
+msgid "Copy failed"
+msgstr ""
+
+#: snapmark/tray.py:130
+msgid "Copy fullscreen to clipboard"
+msgstr ""
+
+#: snapmark/toolbars.py:562
+msgid "Copy to clipboard (Ctrl+C)"
+msgstr ""
+
+#: snapmark/preferences.py:168
+msgid "Copy to clipboard after saving"
+msgstr ""
+
+#: snapmark/toolbars.py:362
+msgid "Custom color…"
+msgstr ""
+
+#: snapmark/preferences.py:53
+msgid "Disable shortcut"
+msgstr ""
+
+#: snapmark/preferences.py:42
+msgid "Disabled"
+msgstr ""
+
+#: snapmark/overlay.py:408
+msgid "Drag to select an area  •  Right-click for menu  •  Esc to cancel"
+msgstr ""
+
+#: snapmark/preferences.py:148
+msgid "File name pattern"
+msgstr ""
+
+#: snapmark/preferences.py:96 snapmark/preferences.py:117
+msgid "Free this shortcut"
+msgstr ""
+
+#: snapmark/preferences.py:112
+msgid "Fullscreen save shortcut"
+msgstr ""
+
+#: snapmark/app.py:322
+msgid "GNOME's own screenshot tool currently uses this key. It will be moved to Shift+Print."
+msgstr ""
+
+#: snapmark/preferences.py:202 snapmark/preferences.py:211
+msgid "GNOME's screenshot tool already uses this shortcut"
+msgstr ""
+
+#: snapmark/preferences.py:173
+msgid "General"
+msgstr ""
+
+#: snapmark/preferences.py:156
+msgid "Image format"
+msgstr ""
+
+#: snapmark/preferences.py:105
+msgid "Instant fullscreen save"
+msgstr ""
+
+#: snapmark/preferences.py:163
+msgid "JPEG quality"
+msgstr ""
+
+#: snapmark/preferences.py:126
+msgid "Keep selected area position"
+msgstr ""
+
+#: snapmark/preferences.py:180
+msgid "Language"
+msgstr ""
+
+#: snapmark/toolbars.py:333
+msgid "Line"
+msgstr ""
+
+#: snapmark/toolbars.py:336
+msgid "Marker"
+msgstr ""
+
+#: snapmark/app.py:329
+msgid "Not now"
+msgstr ""
+
+#: snapmark/app.py:265
+msgid "Open folder"
+msgstr ""
+
+#: snapmark/tray.py:132
+msgid "Open screenshots folder"
+msgstr ""
+
+#: snapmark/toolbars.py:332
+msgid "Pen"
+msgstr ""
+
+#: snapmark/preferences.py:82 snapmark/tray.py:133
+msgid "Preferences"
+msgstr ""
+
+#: snapmark/preferences.py:51
+msgid "Press a shortcut"
+msgstr ""
+
+#: snapmark/preferences.py:51
+msgid "Press the new key combination, or Esc to cancel."
+msgstr ""
+
+#: snapmark/preferences.py:152
+msgid "Preview"
+msgstr ""
+
+#: snapmark/app.py:252
+msgid "Print failed"
+msgstr ""
+
+#: snapmark/overlay.py:692
+msgid "Print…"
+msgstr ""
+
+#: snapmark/toolbars.py:565
+msgid "Print… (Ctrl+P)"
+msgstr ""
+
+#: snapmark/overlay.py:691
+msgid "Quick save"
+msgstr ""
+
+#: snapmark/toolbars.py:564
+msgid "Quick save (Ctrl+Shift+S)"
+msgstr ""
+
+#: snapmark/tray.py:135
+msgid "Quit"
+msgstr ""
+
+#: snapmark/toolbars.py:335
+msgid "Rectangle"
+msgstr ""
+
+#: snapmark/toolbars.py:421
+msgid "Redo (Ctrl+Shift+Z)"
+msgstr ""
+
+#: snapmark/overlay.py:690
+msgid "Save as…"
+msgstr ""
+
+#: snapmark/toolbars.py:563
+msgid "Save as… (Ctrl+S)"
+msgstr ""
+
+#: snapmark/app.py:192 snapmark/app.py:238
+msgid "Save failed"
+msgstr ""
+
+#: snapmark/preferences.py:141
+msgid "Save folder"
+msgstr ""
+
+#: snapmark/tray.py:129
+msgid "Save fullscreen"
+msgstr ""
+
+#: snapmark/app.py:214
+msgid "Save screenshot"
+msgstr ""
+
+#: snapmark/preferences.py:138
+msgid "Saving"
+msgstr ""
+
+#: snapmark/app.py:151
+msgid "Screenshot failed"
+msgstr ""
+
+#: snapmark/app.py:196 snapmark/app.py:243
+msgid "Screenshot saved"
+msgstr ""
+
+#: snapmark/toolbars.py:331
+msgid "Select / Move"
+msgstr ""
+
+#: snapmark/overlay.py:696
+msgid "Select all"
+msgstr ""
+
+#: snapmark/app.py:330
+msgid "Set up shortcut"
+msgstr ""
+
+#: snapmark/preferences.py:176
+msgid "Show notifications"
+msgstr ""
+
+#: snapmark/toolbars.py:394
+msgid "Size"
+msgstr ""
+
+#: snapmark/preferences.py:322
+msgid "SnapMark Preferences"
+msgstr ""
+
+#: snapmark/app.py:320
+#, python-format
+msgid "SnapMark will use the %s key to take screenshots."
+msgstr ""
+
+#: snapmark/preferences.py:133
+msgid "Start automatically at login"
+msgstr ""
+
+#: snapmark/preferences.py:127
+msgid "Start the next capture with the previous selection"
+msgstr ""
+
+#: snapmark/toolbars.py:337
+msgid "Text"
+msgstr ""
+
+#: snapmark/app.py:183
+msgid "The screenshot is ready to paste."
+msgstr ""
+
+#: snapmark/toolbars.py:379
+msgid "Thickness / font size (mouse wheel)"
+msgstr ""
+
+#: snapmark/toolbars.py:418
+msgid "Undo (Ctrl+Z)"
+msgstr ""
+
+#: snapmark/app.py:328
+msgid "Welcome to SnapMark"
+msgstr ""

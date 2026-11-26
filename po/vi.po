@@ -1,0 +1,235 @@
+# Vietnamese translation for SnapMark.
+msgid ""
+msgstr ""
+"Project-Id-Version: snapmark 0.1.0\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "A second shortcut saves the whole screen without opening the editor"
+msgstr "Một phím tắt thứ hai lưu toàn bộ màn hình mà không mở trình chỉnh sửa"
+
+msgid "Arrow"
+msgstr "Mũi tên"
+
+msgid "Automatic"
+msgstr "Tự động"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Capture"
+msgstr "Chụp màn hình"
+
+msgid "Capture and shortcuts"
+msgstr "Chụp màn hình và phím tắt"
+
+msgid "Capture shortcut"
+msgstr "Phím tắt chụp màn hình"
+
+msgid "Change…"
+msgstr "Thay đổi…"
+
+msgid "Choose save folder"
+msgstr "Chọn thư mục lưu"
+
+msgid "Choose…"
+msgstr "Chọn…"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Close (Esc)"
+msgstr "Đóng (Esc)"
+
+msgid "Color"
+msgstr "Màu sắc"
+
+msgid "Copied to clipboard"
+msgstr "Đã sao chép vào bộ nhớ tạm"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copy failed"
+msgstr "Sao chép thất bại"
+
+msgid "Copy fullscreen to clipboard"
+msgstr "Sao chép toàn màn hình vào bộ nhớ tạm"
+
+msgid "Copy to clipboard (Ctrl+C)"
+msgstr "Sao chép vào bộ nhớ tạm (Ctrl+C)"
+
+msgid "Copy to clipboard after saving"
+msgstr "Sao chép vào bộ nhớ tạm sau khi lưu"
+
+msgid "Custom color…"
+msgstr "Màu tùy chỉnh…"
+
+msgid "Disable shortcut"
+msgstr "Tắt phím tắt"
+
+msgid "Disabled"
+msgstr "Đã tắt"
+
+msgid "Drag to select an area  •  Right-click for menu  •  Esc to cancel"
+msgstr "Kéo để chọn vùng  •  Nhấp chuột phải để mở menu  •  Esc để hủy"
+
+msgid "File name pattern"
+msgstr "Mẫu tên tệp"
+
+msgid "Free this shortcut"
+msgstr "Giải phóng phím tắt này"
+
+msgid "Fullscreen save shortcut"
+msgstr "Phím tắt lưu toàn màn hình"
+
+msgid "GNOME's own screenshot tool currently uses this key. It will be moved to Shift+Print."
+msgstr "Công cụ chụp màn hình của GNOME hiện đang dùng phím này. Nó sẽ được chuyển sang Shift+Print."
+
+msgid "GNOME's screenshot tool already uses this shortcut"
+msgstr "Công cụ chụp màn hình của GNOME đã dùng phím tắt này"
+
+msgid "General"
+msgstr "Chung"
+
+msgid "Image format"
+msgstr "Định dạng ảnh"
+
+msgid "Instant fullscreen save"
+msgstr "Lưu nhanh toàn màn hình"
+
+msgid "JPEG quality"
+msgstr "Chất lượng JPEG"
+
+msgid "Keep selected area position"
+msgstr "Nhớ vị trí vùng chọn"
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Line"
+msgstr "Đường thẳng"
+
+msgid "Marker"
+msgstr "Bút dạ quang"
+
+msgid "Not now"
+msgstr "Để sau"
+
+msgid "Open folder"
+msgstr "Mở thư mục"
+
+msgid "Open screenshots folder"
+msgstr "Mở thư mục ảnh chụp"
+
+msgid "Pen"
+msgstr "Bút vẽ"
+
+msgid "Preferences"
+msgstr "Tùy chọn"
+
+msgid "Press a shortcut"
+msgstr "Nhấn một phím tắt"
+
+msgid "Press the new key combination, or Esc to cancel."
+msgstr "Nhấn tổ hợp phím mới, hoặc Esc để hủy."
+
+msgid "Preview"
+msgstr "Xem trước"
+
+msgid "Print failed"
+msgstr "In thất bại"
+
+msgid "Print…"
+msgstr "In…"
+
+msgid "Print… (Ctrl+P)"
+msgstr "In… (Ctrl+P)"
+
+msgid "Quick save"
+msgstr "Lưu nhanh"
+
+msgid "Quick save (Ctrl+Shift+S)"
+msgstr "Lưu nhanh (Ctrl+Shift+S)"
+
+msgid "Quit"
+msgstr "Thoát"
+
+msgid "Rectangle"
+msgstr "Hình chữ nhật"
+
+msgid "Redo (Ctrl+Shift+Z)"
+msgstr "Làm lại (Ctrl+Shift+Z)"
+
+msgid "Save as…"
+msgstr "Lưu thành…"
+
+msgid "Save as… (Ctrl+S)"
+msgstr "Lưu thành… (Ctrl+S)"
+
+msgid "Save failed"
+msgstr "Lưu thất bại"
+
+msgid "Save folder"
+msgstr "Thư mục lưu"
+
+msgid "Save fullscreen"
+msgstr "Lưu toàn màn hình"
+
+msgid "Save screenshot"
+msgstr "Lưu ảnh chụp"
+
+msgid "Saving"
+msgstr "Lưu ảnh"
+
+msgid "Screenshot failed"
+msgstr "Chụp màn hình thất bại"
+
+msgid "Screenshot saved"
+msgstr "Đã lưu ảnh chụp"
+
+msgid "Select / Move"
+msgstr "Chọn / Di chuyển"
+
+msgid "Select all"
+msgstr "Chọn tất cả"
+
+msgid "Set up shortcut"
+msgstr "Thiết lập phím tắt"
+
+msgid "Show notifications"
+msgstr "Hiển thị thông báo"
+
+msgid "Size"
+msgstr "Kích thước"
+
+msgid "SnapMark Preferences"
+msgstr "Tùy chọn SnapMark"
+
+#, python-format
+msgid "SnapMark will use the %s key to take screenshots."
+msgstr "SnapMark sẽ dùng phím %s để chụp màn hình."
+
+msgid "Start automatically at login"
+msgstr "Tự khởi động khi đăng nhập"
+
+msgid "Start the next capture with the previous selection"
+msgstr "Bắt đầu lần chụp tiếp theo với vùng chọn trước đó"
+
+msgid "Text"
+msgstr "Chữ"
+
+msgid "The screenshot is ready to paste."
+msgstr "Ảnh chụp đã sẵn sàng để dán."
+
+msgid "Thickness / font size (mouse wheel)"
+msgstr "Độ dày nét / cỡ chữ (con lăn chuột)"
+
+msgid "Undo (Ctrl+Z)"
+msgstr "Hoàn tác (Ctrl+Z)"
+
+msgid "Welcome to SnapMark"
+msgstr "Chào mừng đến với SnapMark"
