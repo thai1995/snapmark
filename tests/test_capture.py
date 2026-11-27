@@ -52,7 +52,8 @@ def _make_png(path: Path) -> str:
 class CapturePortalTests(unittest.TestCase):
     def test_non_interactive_success_with_parent_window(self):
         with tempfile.TemporaryDirectory() as tmp:
-            uri = _make_png(Path(tmp) / "shot.png")
+            shot_path = Path(tmp) / "shot.png"
+            uri = _make_png(shot_path)
             conn = FakeDBusConnection([(0, {"uri": uri})])
             got, errs = [], []
             capture_screen(conn, got.append, lambda: errs.append("cancel"), errs.append, parent_window="wayland:abc")
@@ -63,6 +64,47 @@ class CapturePortalTests(unittest.TestCase):
             self.assertEqual(len(got), 1)
             self.assertEqual((got[0].get_width(), got[0].get_height()), (12, 8))
             self.assertEqual(errs, [])
+            self.assertFalse(shot_path.exists())
+
+    def test_removes_portal_file_outside_tmp(self):
+        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent) as tmp:
+            shot_path = Path(tmp) / "Screenshot.png"
+            uri = _make_png(shot_path)
+            conn = FakeDBusConnection([(0, {"uri": uri})])
+            got, errs = [], []
+            capture_screen(conn, got.append, lambda: errs.append("cancel"), errs.append)
+            self.assertEqual(len(got), 1)
+            self.assertEqual((got[0].get_width(), got[0].get_height()), (12, 8))
+            self.assertEqual(errs, [])
+            self.assertFalse(shot_path.exists())
+
+    def test_removes_portal_file_on_load_error(self):
+        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent) as tmp:
+            shot_path = Path(tmp) / "Screenshot.png"
+            shot_path.write_bytes(b"not a valid image")
+            uri = Gio.File.new_for_path(str(shot_path)).get_uri()
+            conn = FakeDBusConnection([(0, {"uri": uri})])
+            got, errs = [], []
+            capture_screen(conn, got.append, lambda: errs.append("cancel"), errs.append)
+            self.assertEqual(got, [])
+            self.assertEqual(len(errs), 1)
+            self.assertFalse(shot_path.exists())
+
+    def test_does_not_unlink_symlink(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            real_path = Path(tmp) / "real.png"
+            link_path = Path(tmp) / "link.png"
+            _make_png(real_path)
+            link_path.symlink_to(real_path)
+            uri = Gio.File.new_for_path(str(link_path)).get_uri()
+            conn = FakeDBusConnection([(0, {"uri": uri})])
+            got, errs = [], []
+            capture_screen(conn, got.append, lambda: errs.append("cancel"), errs.append)
+            self.assertEqual(len(got), 1)
+            self.assertEqual((got[0].get_width(), got[0].get_height()), (12, 8))
+            self.assertEqual(errs, [])
+            self.assertTrue(link_path.is_symlink())
+            self.assertTrue(real_path.exists())
 
     def test_cancel_calls_on_cancel(self):
         conn = FakeDBusConnection([(1, {})])

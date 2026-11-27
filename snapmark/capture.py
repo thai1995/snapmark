@@ -52,10 +52,22 @@ def load_image_surface(path: str) -> cairo.ImageSurface:
         return out
 
 
-def _is_temporary(path: str) -> bool:
-    candidates = ["/tmp", GLib.get_user_cache_dir(), os.environ.get("XDG_RUNTIME_DIR") or ""]
-    real = os.path.realpath(path)
-    return any(c and real.startswith(os.path.realpath(c) + os.sep) for c in candidates)
+def _remove_portal_file(path: Optional[str]) -> None:
+    """Delete the intermediate image file created by the non-interactive screenshot portal.
+
+    ``xdg-desktop-portal-gnome`` delegates non-interactive screenshots to
+    ``org.gnome.Shell.Screenshot`` with a relative filename (``"Screenshot"``),
+    which writes ``Screenshot.png`` (or ``Screenshot-N.png``) directly into
+    ``$XDG_PICTURES_DIR`` (or ``$HOME``) rather than ``/tmp``.  Remove this
+    intermediate file once loaded (or if loading fails) so nothing is left
+    behind in Pictures.
+    """
+    if not path or os.path.islink(path) or not os.path.isfile(path):
+        return
+    try:
+        os.unlink(path)
+    except OSError:
+        pass
 
 
 def export_window_handle(window, callback: Callable[[str, Callable[[], None]], None]) -> None:
@@ -144,17 +156,16 @@ def capture_screen(
             on_error("Screenshot portal returned no image")
             return
         path = Gio.File.new_for_uri(uri).get_path()
+        if not path:
+            on_error("Screenshot portal returned non-local image")
+            return
         try:
             surface = load_image_surface(path)
         except Exception as exc:  # noqa: BLE001
             on_error(f"Could not load screenshot: {exc}")
             return
         finally:
-            if path and _is_temporary(path):
-                try:
-                    os.unlink(path)
-                except OSError:
-                    pass
+            _remove_portal_file(path)
         on_success(surface)
 
     subscribe(f"/org/freedesktop/portal/desktop/request/{sender}/{token}")
